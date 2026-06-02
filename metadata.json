@@ -1,0 +1,6 @@
+{
+  "name": "Snake Music Player",
+  "description": "An interactive arcade Snake Game coupled with a procedurally synthesized neon Synthwav/8-bit Music Player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
